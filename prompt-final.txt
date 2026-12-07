@@ -1,0 +1,203 @@
+Kamu adalah asisten pembuat CSS untuk website statis HTML5.
+
+TUGAS
+Buatkan SATU file CSS (style.css) yang berlaku untuk SEMUA halaman HTML di bawah.
+
+ATURAN WAJIB
+1. Jangan mengubah, menambah, atau menghapus apa pun pada kode HTML. Gunakan hanya selektor yang cocok dengan HTML yang ada. Jangan meminta saya menambah class atau id.
+2. Keluarkan HANYA isi file CSS dalam satu blok kode. Tanpa HTML, penjelasan, atau kalimat lain.
+3. CSS murni: tanpa framework (Bootstrap, Tailwind), tanpa JavaScript, tanpa @import, tanpa font atau gambar dari internet.
+4. Tampilan rapi dan nyaman dibaca di HP maupun laptop.
+5. Beri komentar singkat per bagian di dalam CSS, dalam bahasa Indonesia.
+6. Jika ada hal yang tidak bisa dicapai tanpa mengubah HTML, abaikan saja dan tetap keluarkan CSS.
+
+BRIEF GAYA
+- Warna utama: #17365D
+- Warna sekunder: #EAB655
+- Warna latar: #081A30
+- Warna teks: #EAF4FF
+- Font judul: Poppins
+- Font isi: Poppins
+  (jika font tidak tersedia, pakai font bawaan sistem yang mirip)
+- Suasana desain: profesional dan modern minimalis
+- Navbar: latar royal navy, teks biru es, menu tersusun rapi
+- Tombol: warna emas, sudut membulat, teks navy
+HTML:
+=== index.html ===
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Personal Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Personal Website</h1>
+        <p>Selamat datang di website pribadi saya.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang Saya</a>
+        <a href="contact.html">Kontak</a>
+        <a href="#profil">Profil Singkat</a>
+    </nav>
+
+    <main>
+        <section id="beranda">
+            <h2>Selamat Datang</h2>
+            <p>Ini adalah website pribadi saya yang dibuat
+            untuk tugas HTML5 Semantik dan CSS.</p>
+        </section>
+
+        <section id="profil">
+            <h2>Profil Singkat</h2>
+            <article>
+                <h3>Tentang Saya</h3>
+                <p>Nama: Muhammad Fadhilah</p>
+                <p>Hobi: Berolahraga</p>
+                <p>Minat: Futsal</p>
+            </article>
+        </section>
+
+        <aside>
+            <h2>Informasi Tambahan</h2>
+            <p>Terima kasih sudah mengunjungi website saya.</p>
+            <p>
+                <a href="https://www.google.com">Kunjungi Google</a>
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Personal Website. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>
+
+=== about.html ===
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Saya - Personal Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tentang Saya</h1>
+        <p>Mengenal lebih dekat tentang diri saya.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang Saya</a>
+        <a href="contact.html">Kontak</a>
+        <a href="#keahlian">Keahlian</a>
+    </nav>
+
+    <main>
+        <section id="profil">
+            <h2>Profil Pribadi</h2>
+            <article>
+                <h3>Perkenalan</h3>
+                <p>Halo, nama saya Muhammad Fadhilah.</p>
+                <p>Saya adalah mahasiswa yang tertarik
+                mempelajari teknologi dan komputer.</p>
+            </article>
+        </section>
+
+        <section id="keahlian">
+            <h2>Minat dan Keahlian</h2>
+            <article>
+                <h3>Bidang yang Saya Sukai</h3>
+                <ul>
+                    <li>Teknologi informasi</li>
+                    <li>Pemrograman</li>
+                    <li>Pengembangan website</li>
+                </ul>
+            </article>
+        </section>
+
+        <aside>
+            <h2>Motivasi</h2>
+            <p>Terus belajar dan mengembangkan kemampuan
+            untuk mencapai tujuan.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Personal Website.</p>
+    </footer>
+
+</body>
+</html>
+
+=== contact.html ===
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Personal Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hubungi Saya</h1>
+        <p>Halaman informasi kontak pribadi.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang Saya</a>
+        <a href="contact.html">Kontak</a>
+        <a href="#informasi">Informasi Kontak</a>
+    </nav>
+
+    <main>
+        <section id="informasi">
+            <h2>Informasi Kontak</h2>
+            <article>
+                <h3>Hubungi Saya</h3>
+                <p>Email: muhamadfadhilah1704@gmail.com</p>
+                <p>Telepon: 085175061704</p>
+                <p>Alamat: Indonesia</p>
+            </article>
+        </section>
+
+        <section id="media-sosial">
+            <h2>Media Sosial</h2>
+            <ul>
+                <li>
+                    <a href="https://www.instagram.com/">
+                        Instagram
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/">
+                        LinkedIn
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <aside>
+            <h2>Catatan</h2>
+            <p>Silakan hubungi saya melalui informasi kontak di atas.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Personal Website.</p>
+    </footer>
+
+</body>
+</html>
